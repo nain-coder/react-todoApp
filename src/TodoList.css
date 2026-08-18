@@ -1,0 +1,128 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #f4f7fb;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.todo-container {
+    width: 450px;
+    margin: 50px auto;
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.todo-container h2,
+.todo-container h4 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.input-group {
+    display: flex;
+    gap: 10px;
+}
+
+.input-group input {
+    flex: 1;
+    padding: 10px 15px;
+    font-size: 16px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    border-color: #4caf50;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.add-btn {
+    background: #4caf50;
+    color: white;
+}
+
+.add-btn:hover {
+    background: #43a047;
+}
+
+.delete-btn {
+    background: #e53935;
+    color: white;
+    margin-left: 10px;
+}
+
+.delete-btn:hover {
+    background: #c62828;
+}
+
+.done-btn {
+    background: #2196f3;
+    color: white;
+    margin-left: 10px;
+}
+
+.done-btn:hover {
+    background: #1976d2;
+}
+
+.mark-all-btn {
+    width: 100%;
+    margin-top: 20px;
+    background: #673ab7;
+    color: white;
+    font-size: 16px;
+}
+
+.mark-all-btn:hover {
+    background: #5e35b1;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: #f8f9fa;
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.task {
+    font-size: 16px;
+    color: #333;
+    word-break: break-word;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+}
+
+hr {
+    margin: 20px 0;
+    border: none;
+    border-top: 1px solid #ddd;
+}
